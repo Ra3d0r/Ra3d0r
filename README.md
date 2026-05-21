@@ -4,16 +4,4 @@
 
 [![Telegram Badge](https://img.shields.io/badge/-SergeyFo-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/SergeyFo)
 
----
-
-
-```javascript
-const stack = {
-  code: [JavaScript, TypeScript, HTML, CSS],
-  tools: [React, Redux, Node.js, Tailwind, Pug, SCSS, Webpack, Gulp, Git, npm],
-};
-```
----
-
-<img height="200px" align="left" alt="webDev's Github Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ra3d0r&layout=compact&theme=github_dark" />
 
